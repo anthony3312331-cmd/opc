@@ -1,0 +1,1184 @@
+[
+  {
+    "id": "aT-kghIAACIAh9BY",
+    "uid": null,
+    "url": null,
+    "type": "portfolio",
+    "href": "/bpco-mirror/external/api/v2/documents/search",
+    "tags": [],
+    "first_publication_date": "2025-12-15T06:18:58+0000",
+    "last_publication_date": "2025-12-15T13:34:22+0000",
+    "slugs": [
+      "2025-12-10"
+    ],
+    "linked_documents": [],
+    "lang": "ko-kr",
+    "alternate_languages": [],
+    "data": {
+      "order": "2025-12-10",
+      "title": "DESCENTE 90th Campagin",
+      "brand": "DESCENTE",
+      "client": "데상트",
+      "date": "2025-11-01",
+      "location": "In Seoul",
+      "service": "IMC 캠페인 기획/제작/운영",
+      "contents": [
+        {
+          "type": "paragraph",
+          "text": "\"90 Winters, Nothing Untested,” the campaign highlighted the brand’s technical excellence and heritage. Our scope included end-to-end execution—from strategic planning to key creative production such as photo shoots and films, as well as online/offline media placement, press outreach, and viral marketing operations.\"",
+          "spans": [],
+          "direction": "ltr"
+        }
+      ],
+      "contents_kr": [
+        {
+          "type": "paragraph",
+          "text": "\"2025 FW 시즌 데상트 90주년 캠페인을 수행했습니다. “90 Winters, Nothing Untested.” 슬로건을 중심으로 브랜드의 기술력과 헤리티지를 강조하며, 전략 기획부터 화보·영상 등 주요 크리에이티브 제작, 온·오프라인 매체 집행, 보도자료 및 바이럴 운영까지 전 과정을 일괄 수행했습니다.\"",
+          "spans": [],
+          "direction": "ltr"
+        }
+      ],
+      "youtube": "zBN1_2Gbvs0",
+      "thumnail": {
+        "dimensions": {
+          "width": 6720,
+          "height": 4480
+        },
+        "alt": null,
+        "copyright": null,
+        "url": "/bpco-mirror/external/btco/aT-p0HNYClf9oLdL_DESCENTE_0m.jpg",
+        "id": "aT-p0HNYClf9oLdL",
+        "edit": {
+          "x": 0,
+          "y": 0,
+          "zoom": 1,
+          "background": "transparent"
+        }
+      },
+      "contents_images": [
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 6720,
+              "height": 4480
+            },
+            "alt": "DESCENTE",
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-qhnNYClf9oLdO_DESCENTE_2.jpg",
+            "id": "aT-qhnNYClf9oLdO",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 6720,
+              "height": 4480
+            },
+            "alt": "DESCENTE",
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-nlnNYClf9oLc0_DESCENTE_3.jpg",
+            "id": "aT-nlnNYClf9oLc0",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 5971,
+              "height": 3360
+            },
+            "alt": "DESCENTE",
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-nmXNYClf9oLc1_DESCENTE_4.jpeg",
+            "id": "aT-nmXNYClf9oLc1",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 4124,
+              "height": 2318
+            },
+            "alt": "DESCENTE",
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-nmnNYClf9oLc2_DESCENTE_5.png",
+            "id": "aT-nmnNYClf9oLc2",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 4124,
+              "height": 2312
+            },
+            "alt": "DESCENTE",
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-nnHNYClf9oLc3_DESCENTE_6.png",
+            "id": "aT-nnHNYClf9oLc3",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 4032,
+              "height": 2268
+            },
+            "alt": "DESCENTE",
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-nonNYClf9oLc6_DESCENTE_9.jpg",
+            "id": "aT-nonNYClf9oLc6",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 6000,
+              "height": 4000
+            },
+            "alt": "DESCENTE",
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-noHNYClf9oLc5_DESCENTE_8.png",
+            "id": "aT-noHNYClf9oLc5",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "aT-x0BIAACMAh-Uo",
+    "uid": null,
+    "url": null,
+    "type": "portfolio",
+    "href": "/bpco-mirror/external/api/v2/documents/search",
+    "tags": [],
+    "first_publication_date": "2025-12-15T07:05:24+0000",
+    "last_publication_date": "2026-01-13T09:14:02+0000",
+    "slugs": [
+      "2025-12-08"
+    ],
+    "linked_documents": [],
+    "lang": "ko-kr",
+    "alternate_languages": [],
+    "data": {
+      "order": "2025-12-08",
+      "title": "YEOGIEOTTAE an Annual Campaign",
+      "brand": "YEOGIEOTTAE",
+      "client": "여기어때",
+      "date": "2025-12-01",
+      "location": "Global",
+      "service": "OOH 전략",
+      "contents": [
+        {
+          "type": "paragraph",
+          "text": "\"Yeogi Eottae Company launched an airport marketing campaign to strengthen its brand presence in key outbound travel markets. The campaign focused on major airports along high-traffic routes for Korean travelers, including Korea, Japan, and Vietnam, delivering large-scale brand activations across multiple touchpoints. To ensure strong local relevance, Yeogi Eottae tailored its messaging and execution to each market’s cultural context and consumer insights. The company also partnered with prominent figures as brand ambassadors, strengthening brand connection and recognition among local audiences. Through these efforts, Yeogi Eottae reinforced its positioning as a global accommodation platform and accelerated its international brand growth.\"",
+          "spans": [],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "text": "",
+          "spans": [],
+          "direction": "ltr"
+        }
+      ],
+      "contents_kr": [
+        {
+          "type": "paragraph",
+          "text": "\"여기어때는 글로벌 시장 진출을 위한 전략적 공항 마케팅 캠페인을 대대적으로 전개하며 새로운 도약을 시작했습니다. 한국을 비롯해 일본, 베트남 등 한국인 관광객의 주요 여행 동선에 위치한 핵심 공항을 거점으로 대규모 브랜드 캠페인을 펼쳤으며, 단순한 글로벌 확장을 넘어 각 시장의 문화적 맥락과 정서를 깊이 이해한 정교한 현지화 전략을 구현했습니다. 특히 손흥민, 박항서, 마츠다 아키히로 등 각 지역에서 영향력을 보유한 아이콘들을 브랜드 모델로 선정하며 소비자들과 깊이 있는 정서적 연결고리를 구축했습니다. 이러한 전략적 접근은 여기어때가 글로벌 숙박 플랫폼으로서의 경쟁력을 한층 강화하는 동시에, 해외 시장에서 확고한 브랜드 포지셔닝을 구축하는 결정적 계기가 되었습니다.\"",
+          "spans": [],
+          "direction": "ltr"
+        }
+      ],
+      "youtube": "NAL8Dc5irl8",
+      "thumnail": {
+        "dimensions": {
+          "width": 1920,
+          "height": 1080
+        },
+        "alt": null,
+        "copyright": null,
+        "url": "/bpco-mirror/external/btco/aT_TdnNYClf9oLpm_Yeogi_1.jpg",
+        "id": "aT_TdnNYClf9oLpm",
+        "edit": {
+          "x": 0,
+          "y": 0,
+          "zoom": 1,
+          "background": "transparent"
+        }
+      },
+      "contents_images": [
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 1920,
+              "height": 1080
+            },
+            "alt": null,
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-y83NYClf9oLeZ_Yeogi_0main.png",
+            "id": "aT-y83NYClf9oLeZ",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 1920,
+              "height": 1080
+            },
+            "alt": null,
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-y9XNYClf9oLeb_Yeogi_2.jpg",
+            "id": "aT-y9XNYClf9oLeb",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 2048,
+              "height": 1152
+            },
+            "alt": null,
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-y9nNYClf9oLec_Yeogi_3.jpg",
+            "id": "aT-y9nNYClf9oLec",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 2048,
+              "height": 1152
+            },
+            "alt": null,
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-y93NYClf9oLed_Yeogi_4.jpg",
+            "id": "aT-y93NYClf9oLed",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 6000,
+              "height": 4000
+            },
+            "alt": null,
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-y-HNYClf9oLee_Yeogi_5.jpg",
+            "id": "aT-y-HNYClf9oLee",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 6000,
+              "height": 4000
+            },
+            "alt": null,
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-y-XNYClf9oLef_Yeogi_6.JPG",
+            "id": "aT-y-XNYClf9oLef",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "ZWA2tRAAADOXydUB",
+    "uid": null,
+    "url": null,
+    "type": "portfolio",
+    "href": "/bpco-mirror/external/api/v2/documents/search",
+    "tags": [],
+    "first_publication_date": "2023-11-24T05:38:13+0000",
+    "last_publication_date": "2025-12-15T12:54:06+0000",
+    "slugs": [
+      "2025-12-07"
+    ],
+    "linked_documents": [],
+    "lang": "ko-kr",
+    "alternate_languages": [],
+    "data": {
+      "order": "2025-12-07",
+      "title": "hince an annual OOH Campaign",
+      "brand": "hince",
+      "client": "Vivawave",
+      "date": "2023-12-01",
+      "location": "In Seoul",
+      "service": "OOH 연간 전략",
+      "contents": [
+        {
+          "type": "paragraph",
+          "text": "\"Hince is a brand that resonates quite well with women, exuding a high level of sensitivity and a mood-driven aesthetic. In their campaigns, they prioritize the visual concept and color scheme, aligning with the expectations of a beauty brand. BPCO, understanding the needs of their target audience, invests considerable attention to detail in the production of materials. We are doing our best to support Hince annual offline campaign.\"",
+          "spans": [],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "text": "",
+          "spans": [],
+          "direction": "ltr"
+        }
+      ],
+      "contents_kr": [
+        {
+          "type": "paragraph",
+          "text": "\"힌스는 브랜드 카테고리 특성상 비쥬얼과 컬러에 특히 예민할 수 밖에 없습니다. 그들의 니즈를 맞추기 위해서는 인쇄 퀄리티부터 매체환경, 타겟 동선, 로케이션 등을 모두 고려하여 최선의 제안을 해야 합니다. 힌스와 큰그림컴퍼니는 지속적인 커뮤니케이션과 노력으로 매년 성공적인 OOH 캠페인을 만들어가고 있습니다.\"",
+          "spans": [],
+          "direction": "ltr"
+        }
+      ],
+      "youtube": "QIU4anXaXUY",
+      "thumnail": {
+        "dimensions": {
+          "width": 4225,
+          "height": 2376
+        },
+        "alt": null,
+        "copyright": null,
+        "url": "/bpco-mirror/external/btco/aT-t4nNYClf9oLdu_Hince_0main.jpg",
+        "id": "aT-t4nNYClf9oLdu",
+        "edit": {
+          "x": 0,
+          "y": 0,
+          "zoom": 1,
+          "background": "transparent"
+        }
+      },
+      "contents_images": [
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 4000,
+              "height": 2252
+            },
+            "alt": null,
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-t43NYClf9oLdv_Hince_1.jpg",
+            "id": "aT-t43NYClf9oLdv",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 5296,
+              "height": 2979
+            },
+            "alt": null,
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-t5HNYClf9oLdw_Hince_2.jpg",
+            "id": "aT-t5HNYClf9oLdw",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 6000,
+              "height": 3376
+            },
+            "alt": null,
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-t5XNYClf9oLdx_Hince_3.jpg",
+            "id": "aT-t5XNYClf9oLdx",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 5808,
+              "height": 3267
+            },
+            "alt": null,
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-t5nNYClf9oLdy_Hince_4.jpg",
+            "id": "aT-t5nNYClf9oLdy",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 2415,
+              "height": 1434
+            },
+            "alt": null,
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/6561f093531ac2845a255c49_pr35.webp",
+            "id": "ZWHwk1MawoRaJVxJ",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 2415,
+              "height": 1434
+            },
+            "alt": null,
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/6561f093531ac2845a255c4a_pr36.webp",
+            "id": "ZWHwk1MawoRaJVxK",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 2415,
+              "height": 1770
+            },
+            "alt": null,
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/48fcb405-75fa-44ac-9b9a-b94a2cc237a3_pr37-1.webp",
+            "id": "ZXf3gBEAACUA0JE9",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 2475,
+              "height": 1275
+            },
+            "alt": null,
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/6c2a75ef-4f6b-409a-b590-571e4a1dfb23_pr37.webp",
+            "id": "ZXf3ghEAACYA0JFP",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "aT-cQRIAACIAh8Q5",
+    "uid": null,
+    "url": null,
+    "type": "portfolio",
+    "href": "/bpco-mirror/external/api/v2/documents/search",
+    "tags": [],
+    "first_publication_date": "2025-12-15T05:46:28+0000",
+    "last_publication_date": "2025-12-15T13:33:50+0000",
+    "slugs": [
+      "2025-12-12"
+    ],
+    "linked_documents": [],
+    "lang": "ko-kr",
+    "alternate_languages": [],
+    "data": {
+      "order": "2025-12-12",
+      "title": "BAEMIN B OOH Campaign",
+      "brand": "BAEMIN B",
+      "client": "우아한형제들",
+      "date": "2025-10-18",
+      "location": "In Seoul",
+      "service": "OOH전략, 제작/디자인",
+      "contents": [
+        {
+          "type": "paragraph",
+          "text": "\"In September 2025, Big Picture Company executed Baemin’s “Affordable & Fast” campaign in the key commercial district of Hannam-dong through an out-of-home (OOH) advertising installation. This campaign effectively communicated Baemin’s value proposition of fast and affordable delivery through the intuitive slogan “Affordable & Fast,” combined with a large-scale pork belly sculpture that captured strong public attention in one of Seoul’s most highly trafficked areas. By integrating a large-format building façade banner with a three-dimensional pork belly installation, the campaign delivered a creative and impactful visual presence. The installation ensured natural and continuous brand exposure across both pedestrian and vehicular traffic flows. As a result, the campaign successfully enhanced awareness of Baemin’s promotional offerings and strengthened brand favorability, further reinforcing Baemin’s position as Korea’s leading food delivery platform.\"",
+          "spans": [],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "text": "",
+          "spans": [],
+          "direction": "ltr"
+        }
+      ],
+      "contents_kr": [
+        {
+          "type": "paragraph",
+          "text": "\"2025년 9월, 큰그림컴퍼니는 배달의 민족 ‘싸게 잽싸게‘ 캠페인을 한남동 주요 상권에서 옥외광고 형태로 진행하였습니다. 본 캠페인은 배달의민족의 빠르고 합리적인 배달 서비스를 ‘싸게 잽싸게’란 직관적인 카피와 대형 삼겹살 조형물 연출을 통해 전달하며 유동 인구가 밀집된 한남동에서 높은 주목도를 이끌어냈습니다. 건물 전면을 활용한 대형 현수막과 삼겹설 조형물을 결합한 크리에이티브한 형태로 보행자와 차량 동선에서 자연스럽게 브랜드 메시지가 노출되었고 이번 캠페인을 통해 배달의민족 프로모션 인지도 및 브랜드 호감도가 강화되며 대한민국 대표 배달 플랫폼이라는 브랜드 이미지를 더욱 공고히 하였습니다.\"",
+          "spans": [],
+          "direction": "ltr"
+        }
+      ],
+      "youtube": "d_yz_nM5SQQ",
+      "thumnail": {
+        "dimensions": {
+          "width": 4224,
+          "height": 2376
+        },
+        "alt": "BAEMIN B",
+        "copyright": null,
+        "url": "/bpco-mirror/external/btco/aT-ddXNYClf9oLb9_BAEMINB_0main.jpg",
+        "id": "aT-ddXNYClf9oLb9",
+        "edit": {
+          "x": 0,
+          "y": 0,
+          "zoom": 1,
+          "background": "transparent"
+        }
+      },
+      "contents_images": [
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 3808,
+              "height": 2142
+            },
+            "alt": "BAEMIN B",
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-denNYClf9oLcA_BAEMINB_3.jpg",
+            "id": "aT-denNYClf9oLcA",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 4240,
+              "height": 2385
+            },
+            "alt": "BAEMIN B",
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-deXNYClf9oLb__BAEMINB_2.jpg",
+            "id": "aT-deXNYClf9oLb_",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 4212,
+              "height": 2369
+            },
+            "alt": "BAEMIN B",
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-dd3NYClf9oLb-_BAEMINB_1.jpg",
+            "id": "aT-dd3NYClf9oLb-",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "aT-ebhIAAIkYh8d2",
+    "uid": null,
+    "url": null,
+    "type": "portfolio",
+    "href": "/bpco-mirror/external/api/v2/documents/search",
+    "tags": [],
+    "first_publication_date": "2025-12-15T05:41:59+0000",
+    "last_publication_date": "2026-01-27T05:36:39+0000",
+    "slugs": [
+      "2025-12-11"
+    ],
+    "linked_documents": [],
+    "lang": "ko-kr",
+    "alternate_languages": [],
+    "data": {
+      "order": "2025-12-11",
+      "title": "MARITHÉ an annual OOH Campaign",
+      "brand": "MARITHÉ",
+      "client": "레이어",
+      "date": "2024-12-01",
+      "location": "In Seoul",
+      "service": "OOH 연간 전략, 캠페인 제작/운영",
+      "contents": [
+        {
+          "type": "paragraph",
+          "text": "\"Marithé François Girbaud launched a strategic offline communications initiative to strengthen its brand identity, accelerating its expansion into the broader lifestyle space. From the Grand Hyatt ice rink promotion to key OOH placements across major Seoul city-center districts for the 25SS and 25FW seasons, and the Seongsu flagship store renewal opening promotion, the brand executed campaigns rooted in consumers’ everyday paths and experiential touchpoints—going beyond simple media exposure to deliver an experience-led strategy that precisely reflected seasonal and spatial context. In particular, by featuring Go Youn-jung and Cha Eun-woo as brand models, Marithé François Girbaud built a trendy yet refined image and communicated its intended sensibility and message with consistency. This strategic approach contributed to solidifying the brand’s positioning as a lifestyle brand beyond fashion.\"",
+          "spans": [],
+          "direction": "ltr"
+        }
+      ],
+      "contents_kr": [
+        {
+          "type": "paragraph",
+          "text": "\"마리떼프랑소와저버는 브랜드 정체성 강화를 위한 전략적 오프라인 커뮤니케이션을 전개하며, 라이프스타일 전반으로의 확장을 본격화했습니다. 그랜드 하얏트 아이스링크 프로모션을 비롯해 25SS·25FW 시즌 서울 주요 도심 핵심 상권 OOH 매체 집행, 성수동 플래그십 스토어 리뉴얼 오픈 프로모션까지 소비자의 일상 동선과 경험 접점에 기반한 브랜드 캠페인을 전개했으며, 단순한 매체 노출을 넘어 시즌과 공간 맥락을 정교하게 반영한 경험 중심 전략을 구현했습니다. 특히 고윤정과 차은우를 브랜드 모델로 기용해 트렌디하면서도 세련된 이미지를 구축하며, 브랜드가 지향하는 감성과 메시지를 일관되게 전달했습니다. 이러한 전략적 접근은 마리떼프랑소와저버가 패션을 넘어 라이프스타일 브랜드로서의 포지셔닝을 공고히 하는 데 기여했습니다.\"",
+          "spans": [],
+          "direction": "ltr"
+        }
+      ],
+      "youtube": "ij8wBGNcsHc",
+      "thumnail": {
+        "dimensions": {
+          "width": 5612,
+          "height": 3156
+        },
+        "alt": "MARITHÉ",
+        "copyright": null,
+        "url": "/bpco-mirror/external/btco/aT-fBHNYClf9oLcF_marihte_0main.png",
+        "id": "aT-fBHNYClf9oLcF",
+        "edit": {
+          "x": 0,
+          "y": 0,
+          "zoom": 1,
+          "background": "transparent"
+        }
+      },
+      "contents_images": [
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 3840,
+              "height": 2160
+            },
+            "alt": "MARITHÉ",
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-fB3NYClf9oLcG_marihte_1.png",
+            "id": "aT-fB3NYClf9oLcG",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 2880,
+              "height": 1620
+            },
+            "alt": "MARITHÉ",
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-fCHNYClf9oLcH_marihte_2.png",
+            "id": "aT-fCHNYClf9oLcH",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 6240,
+              "height": 3512
+            },
+            "alt": "MARITHÉ",
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-fCnNYClf9oLcI_marihte_3.JPG",
+            "id": "aT-fCnNYClf9oLcI",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 6240,
+              "height": 3512
+            },
+            "alt": "MARITHÉ",
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-fC3NYClf9oLcJ_marihte_4.JPG",
+            "id": "aT-fC3NYClf9oLcJ",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 6960,
+              "height": 4640
+            },
+            "alt": "MARITHÉ",
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-fD3NYClf9oLcM_marihte_7.JPG",
+            "id": "aT-fD3NYClf9oLcM",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 8192,
+              "height": 5464
+            },
+            "alt": "MARITHÉ",
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-fDnNYClf9oLcL_marihte_6.JPG",
+            "id": "aT-fDnNYClf9oLcL",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 8192,
+              "height": 5464
+            },
+            "alt": "MARITHÉ",
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-fDXNYClf9oLcK_marihte_5.JPG",
+            "id": "aT-fDXNYClf9oLcK",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "aT-hvBIAACMAh8x7",
+    "uid": null,
+    "url": null,
+    "type": "portfolio",
+    "href": "/bpco-mirror/external/api/v2/documents/search",
+    "tags": [],
+    "first_publication_date": "2025-12-15T05:57:41+0000",
+    "last_publication_date": "2025-12-15T13:41:20+0000",
+    "slugs": [
+      "2025-12-06"
+    ],
+    "linked_documents": [],
+    "lang": "ko-kr",
+    "alternate_languages": [],
+    "data": {
+      "order": "2025-12-06",
+      "title": "NAVER OOH Campaign",
+      "brand": "NAVER SHOPPING",
+      "client": "네이버",
+      "date": "2024-11-11",
+      "location": "In Seoul",
+      "service": "OOH 전략",
+      "contents": [
+        {
+          "type": "paragraph",
+          "text": "\"In 2024, BIGPICTURE COMPANY executed NAVER Kang Sale’s OOH campaign across Seoul. Through this campaign, we enhanced promotion awareness, increased consumer engagement, boosted sales, and strengthened brand credibility, maximizing the influence and participation in NAVER Shopping.\"",
+          "spans": [],
+          "direction": "ltr"
+        }
+      ],
+      "contents_kr": [
+        {
+          "type": "paragraph",
+          "text": "\"2024년, 큰그림컴퍼니는 '네이버 강세일'의 OOH 캠페인을 서울 전역에서 진행하였습니다. 이번 캠페인을 통해 프로모션 인지도 강화, 소비자 유입 증가, 매출 증대, 브랜드 신뢰도 상승을 이루며 네이버 쇼핑의 영향력과 참여도를 극대화하는 데 기여했습니다.\"",
+          "spans": [],
+          "direction": "ltr"
+        }
+      ],
+      "youtube": "Hji2BS504A8",
+      "thumnail": {
+        "dimensions": {
+          "width": 3840,
+          "height": 2160
+        },
+        "alt": null,
+        "copyright": null,
+        "url": "/bpco-mirror/external/btco/aT_V7XNYClf9oLq7_Naver_0.jpg",
+        "id": "aT_V7XNYClf9oLq7",
+        "edit": {
+          "x": 0,
+          "y": 0,
+          "zoom": 1,
+          "background": "transparent"
+        }
+      },
+      "contents_images": [
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 5472,
+              "height": 3072
+            },
+            "alt": "NAVER",
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-jGHNYClf9oLcd_Naver_1.png",
+            "id": "aT-jGHNYClf9oLcd",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 3726,
+              "height": 2092
+            },
+            "alt": "NAVER",
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-jGXNYClf9oLce_Naver_2.png",
+            "id": "aT-jGXNYClf9oLce",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 3726,
+              "height": 2092
+            },
+            "alt": "NAVER",
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-jG3NYClf9oLcf_Naver_3.png",
+            "id": "aT-jG3NYClf9oLcf",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "ZWA2CRAAACuXydIC",
+    "uid": null,
+    "url": null,
+    "type": "portfolio",
+    "href": "/bpco-mirror/external/api/v2/documents/search",
+    "tags": [],
+    "first_publication_date": "2023-11-24T05:38:22+0000",
+    "last_publication_date": "2025-12-15T12:52:05+0000",
+    "slugs": [
+      "2025-12-09"
+    ],
+    "linked_documents": [],
+    "lang": "ko-kr",
+    "alternate_languages": [],
+    "data": {
+      "order": "2025-12-09",
+      "title": "Pokémon GO an Annual Campaign",
+      "brand": "Pokémon GO",
+      "client": "NIANTIC",
+      "date": "2025-12-13",
+      "location": "Nationwide in Korea",
+      "service": "BTL 중심 브랜드 캠페인 기획/제작/운영",
+      "contents": [
+        {
+          "type": "paragraph",
+          "text": "\"We are the annual lead agency for live events of the global mobile game “Pokémon GO”. Our scope covers the entire end-to-end process, including venue sourcing, spatial planning, event design and operations, vendor coordination, and integrated on/offline promotion. In addition to brand-exclusive events, we consistently deliver high performance and high satisfaction in collaborations with local governments and corporate partners. By providing a stable, high-quality play environment, we contribute to enhancing user experience and driving long-term retention.\"",
+          "spans": [],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "text": "",
+          "spans": [],
+          "direction": "ltr"
+        }
+      ],
+      "contents_kr": [
+        {
+          "type": "paragraph",
+          "text": "\"글로벌 모바일 게임 “Pokémon GO”의 라이브 이벤트를 연간 단위로 전담하고 있습니다. 베뉴 섭외부터 공간 기획, 행사 구성 및 운영, 협력사 커뮤니케이션, 온·오프라인 홍보까지 전체 프로세스를 원스톱으로 수행합니다.\n브랜드 단독 이벤트는 물론, 지자체 및 기업과의 협업 프로젝트에서도 높은 만족도와 성과를 지속적으로 창출하고 있으며,안정적이고 완성도 높은 플레이 환경을 제공함으로써 유저 경험 향상과 장기적인 리텐션 제고에 기여하고 있습니다.\"",
+          "spans": [],
+          "direction": "ltr"
+        }
+      ],
+      "youtube": "MHZ_KXohIwA",
+      "thumnail": {
+        "dimensions": {
+          "width": 6000,
+          "height": 4000
+        },
+        "alt": null,
+        "copyright": null,
+        "url": "/bpco-mirror/external/btco/aT-sFnNYClf9oLdc_pokemon_0main.jpg",
+        "id": "aT-sFnNYClf9oLdc",
+        "edit": {
+          "x": 0,
+          "y": 0,
+          "zoom": 1,
+          "background": "transparent"
+        }
+      },
+      "contents_images": [
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 5727,
+              "height": 3221
+            },
+            "alt": null,
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-sG3NYClf9oLdf_pokemon_3.jpg",
+            "id": "aT-sG3NYClf9oLdf",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 5894,
+              "height": 3315
+            },
+            "alt": null,
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-sHXNYClf9oLdg_pokemon_4.jpg",
+            "id": "aT-sHXNYClf9oLdg",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 6000,
+              "height": 3376
+            },
+            "alt": null,
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-sH3NYClf9oLdh_pokemon_5.jpg",
+            "id": "aT-sH3NYClf9oLdh",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 6000,
+              "height": 3376
+            },
+            "alt": null,
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-sIHNYClf9oLdi_pokemon_6.jpg",
+            "id": "aT-sIHNYClf9oLdi",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 6000,
+              "height": 3376
+            },
+            "alt": null,
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-sIXNYClf9oLdj_pokemon_7.jpg",
+            "id": "aT-sIXNYClf9oLdj",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 5918,
+              "height": 3330
+            },
+            "alt": null,
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-sJHNYClf9oLdl_pokemon_9.jpg",
+            "id": "aT-sJHNYClf9oLdl",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        },
+        {
+          "contents_img": {
+            "dimensions": {
+              "width": 5850,
+              "height": 3291
+            },
+            "alt": null,
+            "copyright": null,
+            "url": "/bpco-mirror/external/btco/aT-sInNYClf9oLdk_pokemon_8.jpg",
+            "id": "aT-sInNYClf9oLdk",
+            "edit": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "background": "transparent"
+            }
+          }
+        }
+      ]
+    }
+  }
+]

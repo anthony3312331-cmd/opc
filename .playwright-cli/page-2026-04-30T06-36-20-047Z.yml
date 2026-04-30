@@ -1,0 +1,110 @@
+- generic [ref=e3]:
+  - banner:
+    - navigation "主导航" [ref=e7]:
+      - button "HOME" [ref=e8]
+      - button "PROJECTS" [ref=e9]
+      - button "CONTACT" [ref=e10]
+    - button "切换菜单":
+      - img
+  - generic [ref=e12]:
+    - paragraph [ref=e13]: Loading Qiantang AI Ecosystem Valley
+    - strong [ref=e14]: 00%
+    - generic [ref=e16]: PLEASE WAIT · SYSTEM BOOTSTRAP
+  - generic:
+    - generic: HOME
+  - main [ref=e17]:
+    - generic "Qiantang AI mirror homepage" [ref=e18]:
+      - generic [ref=e19]:
+        - paragraph [ref=e20]: 我们将“模型能力、产业需求、协作网络”放进同一块可视化墙体， 让生态伙伴在同一叙事里看见机会、进入协作并共同交付结果。
+        - generic "Qiantang AI 3D outdoor billboard":
+          - generic:
+            - complementary:
+              - paragraph:
+                - text: Bigpicture logic
+                - text: Qiantang AI
+                - text: Open future
+              - generic: PLATFORM SNAPSHOT
+            - generic:
+              - paragraph:
+                - text: 08-2026, START
+                - text: QIANTANG AI
+              - generic:
+                - generic: PEOPLE
+                - generic: MODEL
+                - generic: VALLEY
+              - paragraph: WE ORGANIZE MODEL CAPABILITY · INDUSTRY SCENARIOS · TEAM DELIVERY
+        - generic [ref=e21]:
+          - generic [ref=e22]: QIANTANG AI ECOSYSTEM VALLEY
+          - paragraph [ref=e23]: PLATFORM SNAPSHOT · MIRROR NARRATIVE
+          - strong [ref=e24]: "2026"
+        - paragraph [ref=e26]: Please scroll down
+      - generic [ref=e31]:
+        - generic: principle
+        - article [ref=e34]:
+          - text: QIANTANG METHOD
+          - heading "Entertaining" [level=2] [ref=e35]
+          - paragraph [ref=e36]: 钱塘 AI 生态谷把企业协作做成可被体验的公共空间，强调“共创过程本身就是价值”。
+        - tablist "Principles" [ref=e37]:
+          - tab "01 让产业合作可感知、可参与、可分享 →" [selected] [ref=e38]:
+            - strong [ref=e39]: "01"
+            - generic [ref=e40]: 让产业合作可感知、可参与、可分享
+            - generic [ref=e41]: →
+          - tab "02 持续提出新解法与新样式 →" [ref=e42]:
+            - strong [ref=e43]: "02"
+            - generic [ref=e44]: 持续提出新解法与新样式
+            - generic [ref=e45]: →
+          - tab "03 沉淀可复用方法与可追溯成果 →" [ref=e46]:
+            - strong [ref=e47]: "03"
+            - generic [ref=e48]: 沉淀可复用方法与可追溯成果
+            - generic [ref=e49]: →
+        - button "ENTER LEARNING LOUNGE" [ref=e50]:
+          - text: ENTER LEARNING LOUNGE
+          - img [ref=e51]
+      - generic [ref=e53]:
+        - generic: mission
+        - generic [ref=e54]: We prove ecosystem value through visible collaboration.
+        - article [ref=e55]:
+          - text: MISSION
+          - heading "把企业问题转为可共创任务" [level=2] [ref=e56]
+          - paragraph [ref=e57]: 通过 ARK-SPACE、学习会客厅和项目跑道， 将“需求、模型、数据、团队”组织成可持续协作的闭环系统。
+          - list [ref=e58]:
+            - listitem [ref=e59]: 企业化身建模与身份管理
+            - listitem [ref=e60]: 任务拆解与跨团队协同执行
+            - listitem [ref=e61]: 案例沉淀与生态复用增长
+          - button "OPEN ARK-SPACE" [ref=e62]:
+            - text: OPEN ARK-SPACE
+            - img [ref=e63]
+      - generic [ref=e65]:
+        - generic [ref=e66]:
+          - generic [ref=e68]:
+            - generic [ref=e69]: AI VALLEY
+            - strong [ref=e70]: 4P · CREATIVE · CAMPAIGN
+            - generic [ref=e71]:
+              - emphasis [ref=e72]: LIVE
+              - generic [ref=e73]: QIANTANG / ARK-SPACE NODE
+          - generic [ref=e76]: CENTER VISUAL FIELD / SINGLE CASE FOCUS
+          - paragraph [ref=e77]: 以“产业协作可视化”为核心，把企业化身、项目里程碑和生态能力映射到统一的空间叙事中。
+        - button "VIEW PROJECT ARCHIVE" [ref=e78]:
+          - text: VIEW PROJECT ARCHIVE
+          - img [ref=e79]
+      - generic [ref=e81]:
+        - generic: SAY HI
+        - generic "ecosystem stats" [ref=e82]:
+          - generic [ref=e83]: Enterprise Avatars 120+
+          - generic [ref=e84]: Active Projects 36
+          - generic [ref=e85]: Industry Tracks 18
+          - generic [ref=e86]: Collaboration Loop 24/7
+        - generic [ref=e88]:
+          - generic [ref=e89]: QIANTANG AI
+          - generic [ref=e90]: ECOSYSTEM VALLEY
+          - generic [ref=e91]: OPEN COLLABORATION
+          - generic [ref=e92]: QIANTANG AI
+          - generic [ref=e93]: ECOSYSTEM VALLEY
+          - generic [ref=e94]: OPEN COLLABORATION
+        - article [ref=e95]:
+          - paragraph [ref=e96]: CONTACT ENTRY
+          - heading "进入钱塘 AI 生态谷" [level=3] [ref=e97]
+          - generic [ref=e98]: 提交你的项目目标与协作方向，我们将在 1-3 个工作日内完成对接。
+        - button "ENTER THE VALLEY" [ref=e99]:
+          - text: ENTER THE VALLEY
+          - img [ref=e100]
